@@ -17,7 +17,7 @@ const whatWeather = (code) => {
     else if (code == 65 || code == 82) return {description: 'Heavy Rain', icon: 'cloud-rain-wind'}
     else if (code == 56 || code == 57 || code == 66 || code == 67) return {description: 'Icy Rain', icon: 'cloud-hail'}
     else if (code == 71 || code == 73 || code == 75 || code == 77 || code == 85 || code == 86) return {description: 'Snow', icon: 'cloud-snow'}
-    else if (code == 95 || code == 96 || code == 99) return {description: 'Thunderstorm', icon: 'cloud-lightening'}
+    else if (code == 95 || code == 96 || code == 99) return {description: 'Thunderstorm', icon: 'cloud-lightning'}
     else return {description: 'Unknown', icon: 'circle-help'}
 }
 
